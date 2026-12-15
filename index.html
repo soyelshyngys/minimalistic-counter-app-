@@ -1,18 +1,20 @@
-<html>
-<head>
-    <link rel="stylesheet" href="index.css">
-</head>
-<body>
-<div class="container">
-    <h1>Counter App</h1>
-    <h2 id="count-el">0</h2>
-    <button id="increment-btn" onclick="increment()">INCREMENT</button>
-    <button id="save-btn" onclick="save()">SAVE</button>
-    <button id="delete-btn" onclick="deleteEntries()">DELETE</button>
-
-    <p id="save-el">Previous entries: </p>
-</div>
-<script src="index.js">
-</script>
-</body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Counter App</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Counter App</h1>
+      <output id="count-el" aria-label="Current count">0</output>
+      <button id="increment-btn">INCREMENT</button>
+      <button id="save-btn">SAVE</button>
+      <button id="delete-btn">DELETE</button>
+      <p id="save-el">Previous entries: <span id="entries"></span></p>
+    </main>
+  </body>
 </html>
